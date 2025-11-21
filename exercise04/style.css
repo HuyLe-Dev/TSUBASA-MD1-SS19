@@ -1,0 +1,191 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+h1 {
+  text-align: center;
+}
+
+.header {
+  background-color: tomato;
+  padding: 20px;
+}
+#todo-form {
+  display: flex;
+  margin-bottom: 20px;
+}
+input[type="text"] {
+  width: 70%;
+  padding: 8px;
+  border: 0;
+}
+#todo-form button {
+  width: 30%;
+  border: 0;
+}
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+}
+
+.todo-item {
+  cursor: pointer;
+  padding: 6px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.todo-item::before {
+  display: none; /* hidden by default */
+  position: absolute;
+  content: "✓";
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  font-weight: bold;
+  color: white;
+}
+
+.todo-item.selected::before {
+  display: block; /* show only when selected */
+}
+
+li:nth-child(odd) {
+  background-color: rgb(233, 231, 231);
+}
+
+li:nth-child(even) {
+  background-color: gainsboro;
+}
+
+.todo-item.selected {
+  background-color: gray;
+  text-decoration: line-through;
+}
+.todo-item .actions {
+  margin-left: 12px;
+}
+
+.actions button {
+  margin-left: 5px;
+}
+
+.ri-check-line {
+  width: 30px;
+  height: 30px;
+  color: red;
+}
+
+.appear {
+  display: block;
+}
+
+/* Styles moved from inline in index.html */
+.page-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background: linear-gradient(180deg, #7ee8fa 0%, #80ffdb 100%);
+}
+
+.card {
+  width: 720px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card .header {
+  background: transparent;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.card-title {
+  font-size: 48px;
+  margin: 0 0 20px 0;
+  text-align: left;
+}
+
+.card #todo-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 0;
+}
+
+.card #todo-form input[type="text"] {
+  flex: 1;
+  padding: 16px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.card #todo-form button {
+  width: 64px;
+  height: 48px;
+  background: #b388ff;
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  font-size: 24px;
+}
+
+.card ul#todo-list {
+  margin-top: 20px;
+}
+
+.card ul#todo-list li {
+  padding: 16px 30px;
+  border-bottom: none;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.card .todo-item {
+  padding: 8px 12px;
+  font-size: 20px;
+}
+
+.card .actions .delete-btn {
+  background: #e74c3c;
+  color: #fff;
+  border: 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 28px;
+}
+
+.pending-count {
+  font-size: 18px;
+}
+
+#clear-all {
+  background: #9b59ff;
+  color: #fff;
+  border: 0;
+  padding: 10px 18px;
+  border-radius: 6px;
+}

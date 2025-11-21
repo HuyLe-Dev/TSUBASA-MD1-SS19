@@ -1,0 +1,167 @@
+/* Base */
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* Purple patterned background */
+body {
+  background-color: #3a2450;
+  background-image: radial-gradient(
+      rgba(255, 255, 255, 0.02) 1px,
+      transparent 1px
+    ),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 40px 40px, 40px 40px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.top-cta {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 26px;
+}
+.cta-box {
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff;
+  padding: 14px 30px;
+  border-radius: 6px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.container {
+  width: 760px;
+}
+.bookmarks {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.bookmark-card {
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff;
+  padding: 18px 22px;
+  border-radius: 6px;
+  min-width: 320px;
+  position: relative;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+.bookmark-card .close {
+  position: absolute;
+  right: 8px;
+  top: 6px;
+  background: transparent;
+  border: 0;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+}
+.bm-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.bm-icon {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  font-weight: 700;
+}
+.bm-title {
+  font-size: 14px;
+  color: #fff;
+  opacity: 0.95;
+  font-weight: 700;
+}
+
+.modal {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: none; /* hidden by default, shown when .open is added */
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+/* show modal when .open is present on the #bookmarkModal element */
+#bookmarkModal.open {
+  display: flex;
+}
+.modal-card {
+  width: 560px;
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+.modal-header {
+  background: #6b2d7a;
+  color: #fff;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+}
+.modal-header .modal-close {
+  background: transparent;
+  border: 0;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+}
+.modal-body {
+  padding: 18px;
+}
+.modal-body label {
+  display: block;
+  font-size: 13px;
+  color: #6b2d7a;
+  margin-top: 8px;
+}
+.modal-body input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 6px;
+  border: 1px solid #dcd6e4;
+  border-radius: 3px;
+}
+.modal-actions {
+  margin-top: 14px;
+}
+.btn-save {
+  background: #6b2d7a;
+  color: #fff;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Small tweaks for look */
+.bookmark-card .bm-title {
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+table {
+  margin-top: 30px;
+  color: white;
+}

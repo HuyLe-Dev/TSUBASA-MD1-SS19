@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD ToDo List</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <div class="card">
+        <div class="header">
+          <h1 class="card-title">Todo App</h1>
+
+          <form id="todo-form">
+            <input
+              type="text"
+              id="todo-input"
+              placeholder="Add your new todo"
+              required
+            />
+            <button type="submit" title="Add">+</button>
+          </form>
+        </div>
+
+        <ul id="todo-list">
+          <li>
+            <div class="todo-item">
+              Quét nhà
+              <div class="actions">
+                <button class="delete-btn">
+                  <i class="ri-delete-bin-line"></i>
+                </button>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="todo-item">
+              Rửa bát
+              <div class="actions">
+                <button class="delete-btn">
+                  <i class="ri-delete-bin-line"></i>
+                </button>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <div class="card-footer">
+          <div class="pending-count"></div>
+          <button id="clear-all">Clear All</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
